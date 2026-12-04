@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite the survey paper below."
+type: dataset
+title: "SPACE_FPGA_NNs_SURVEY_DATA"
+authors:
+  - family-names: "Antunes"
+    given-names: "Pedro"
+  - family-names: "Podobas"
+    given-names: "Artur"
+version: 1.0.0
+date-released: 2026-12-04
+url: "https://github.com/asap-space/SPACE_FPGA_NNs_SURVEY_DATA"
+keywords:
+  - "Field Programmable Gate Arrays (FPGAs)"
+  - "deep learning"
+  - "onboard processing"
+  - "space missions"
+  - "edge AI"
+  - "fault tolerance"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Antunes"
+      given-names: "Pedro"
+    - family-names: "Podobas"
+      given-names: "Artur"
+  title: "FPGA-Based Neural Network Accelerators for Space Missions: A Survey"
+  journal: "ACM Computing Surveys"
+  publisher:
+    name: "Association for Computing Machinery"
+    city: "New York, NY"
+    country: "US"
+  year: 2026
+  month: 11
+  volume: 59
+  issue: 2
+  issn: "0360-0300"
+  doi: "10.1145/3857797"
+  url: "https://doi.org/10.1145/3857797"
+  abstract: >-
+    Space missions are growing ever more ambitious, placing greater demands on
+    onboard computing. Field-programmable gate arrays (FPGAs) have garnered
+    interest due to their reconfigurability and cost-effectiveness. At the same
+    time, neural network (NN)-based methods are proving invaluable for critical
+    spacecraft tasks such as autonomous operations, remote sensing, selective
+    downlink, and data compression. This survey reviews and classifies the
+    state-of-the-art in FPGA-based NN accelerators for space missions. We
+    examine current trends, highlight key challenges, and suggest directions for
+    future research. This work highlights key aspects for integrating
+    high-performance NN acceleration into next-generation spacecraft computing
+    systems.
